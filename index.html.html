@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>المتنبئ الذكي للألعاب - المغرب</title>
+  <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet" />
+  <style>
+    .console-box {
+      font-family: monospace;
+      background-color: #1a1a1a;
+      padding: 1rem;
+      border-radius: 0.5rem;
+      box-shadow: 0 0 20px #00ff88;
+      color: #00ff88;
+      height: 250px;
+      overflow-y: auto;
+    }
+    .loading-screen {
+      font-family: monospace;
+      background: #000;
+      color: #00ff88;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      height: 100vh;
+      flex-direction: column;
+      z-index: 50;
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+    }
+    .hidden-screen {
+      display: none;
+    }
+  </style>
+</head>
+<body class="bg-gray-900 text-white font-sans">
+  <div id="loading" class="loading-screen">
+    <p>جاري التحميل... مرجوًا الانتظار لتجهيز تجربتك.</p>
+  </div>
+
+  <div id="mainContent" class="hidden-screen">
+    <header class="w-full bg-gray-800 p-4 flex justify-between items-center">
+      <h1 class="text-xl font-bold text-green-400">Melbet المتنبئ الذكي</h1>
+      <nav class="space-x-4">
+        <a href="#how" class="hover:text-green-400">كيف يعمل</a>
+        <a href="#games" class="hover:text-green-400">الألعاب</a>
+        <a href="#start" class="hover:text-green-400">ابدأ الآن</a>
+      </nav>
+    </header>
+
+    <section id="start" class="min-h-screen flex flex-col items-center justify-center px-4 text-center">
+      <h2 class="text-3xl md:text-5xl font-bold mb-6">اربح أموالاً حقيقية مع تنبؤات ذكية</h2>
+      <p class="max-w-xl mb-8 text-gray-300">
+        انضم إلى آلاف المستخدمين الذين يستخدمون ذكاءنا الصناعي للربح في Aviator وMines. نسبة دقة التنبؤات تصل إلى 96%، إشارات فورية، وسحب سريع!
+      </p>
+      <button id="startButton" class="bg-green-500 hover:bg-green-600 text-white font-semibold py-3 px-6 rounded-xl text-lg transition">
+        ابدأ الربح الآن
+      </button>
+
+      <div id="errorBox" class="hidden bg-red-600 p-6 rounded-xl max-w-md mx-auto mt-6">
+        <h2 class="text-xl font-bold mb-2">⚠️ الحساب غير موجود</h2>
+        <p class="mb-4">
+          يبدو أنك غير مسجل بعد. يرجى إنشاء <span style="font-weight: bold; text-decoration: underline">حساب جديد</span> في Melbet وإيداع 50 MAD لفتح الوصول إلى التنبؤات.
+        </p>
+        <p>لا يمكنك استعمال حسابك القديم</p>
+        <p class="text-lg mb-4 text-yellow-400">
+          استعمل رمز الترويج: <strong>MHS77</strong>
+        </p>
+        <a href="https://refpa3665.com/L?tag=d_4626153m_59745c_&site=4626153&ad=59745&r=registration"
+           target="_blank"
+           class="inline-block bg-yellow-400 hover:bg-yellow-500 text-black font-bold py-2 px-4 rounded-lg transition">
+          سجل الآن في Melbet
+        </a>
+      </div>
+    </section>
+
+    <section class="bg-gray-800 py-12 px-6 text-center">
+      <h3 class="text-2xl font-bold text-green-400 mb-6">أعلى الرابحين لليوم (MAD)</h3>
+      <div class="grid md:grid-cols-2 gap-4 text-right max-w-4xl mx-auto text-sm text-green-300">
+<p>👤 معرف: 1218473422 – 6,574 MAD</p>
+<p>👤 معرف: 9912384741 – 6,533 MAD</p>
+<p>👤 معرف: 3099234822 – 5,738 MAD</p>
+<p>👤 معرف: 1187339121 – 2,753 MAD</p>
+<p>👤 معرف: 4412900113 – 2,506 MAD</p>
+<p>👤 معرف: 8283721091 – 2,328 MAD</p>
+<p>👤 معرف: 7751937742 – 1,643 MAD</p>
+<p>👤 معرف: 5554921811 – 1,412 MAD</p>
+<p>👤 معرف: 1983238742 – 1,339 MAD</p>
+<p>👤 معرف: 3377749301 – 704 MAD</p>
+</div>
+    </section>
+
+    <section id="games" class="bg-gray-800 py-12 px-6 text-center">
+      <h3 class="text-2xl font-bold text-green-400 mb-6">الألعاب المدعومة</h3>
+      <div class="grid md:grid-cols-3 gap-6 max-w-5xl mx-auto">
+        <div class="bg-gray-700 p-6 rounded-xl shadow-lg">
+          <h4 class="text-xl font-bold mb-2">🎮 Aviator</h4>
+          <p class="text-gray-300">توقع الوقت المناسب للسحب قبل إقلاع الطائرة! الذكاء الصناعي يتعرف على أنماط الإقلاع في الوقت الفعلي.</p>
+        </div>
+        <div class="bg-gray-700 p-6 rounded-xl shadow-lg">
+          <h4 class="text-xl font-bold mb-2">💣 Mines</h4>
+          <p class="text-gray-300">تجنب القنابل وحقق الأرباح. نظامنا يحدد المسارات الأقل خطراً.</p>
+        </div>
+        <div class="bg-gray-700 p-6 rounded-xl shadow-lg">
+          <h4 class="text-xl font-bold mb-2">🥅 Penalty</h4>
+          <p class="text-gray-300">اعرف أين تسدد أو تتجه. تفوّق على الحارس من خلال توقعات ذكية.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="how" class="bg-gray-900 py-12 px-6 text-center">
+      <h3 class="text-2xl font-bold text-green-400 mb-6">كيف يعمل</h3>
+      <div class="max-w-3xl mx-auto space-y-4 text-gray-300">
+        <p>📡 نظام الذكاء الصناعي يراقب بيانات الألعاب المباشرة ونتائجها السابقة 24/7.</p>
+        <p>💡 يحدد الأنماط التي تؤدي إلى الفوز باستمرار.</p>
+        <p>📲 تحصل على التنبؤات الفورية التي يمكنك الوثوق بها - مباشرة على جهازك.</p>
+      </div>
+    </section>
+
+    <section class="bg-black py-12 px-6 text-center">
+      <h3 class="text-xl font-bold text-green-400 mb-4">[ سجل النظام ]</h3>
+      <div class="console-box max-w-3xl mx-auto text-right" id="console">
+        <p>[INFO] تم تفعيل خدمة التنبؤ ✅</p>
+      </div>
+    </section>
+
+    <footer class="text-center text-gray-500 text-sm py-6">
+      © 2025 المتنبئ الذكي. غير تابع لـ Melbet. الرجاء الاستخدام بحذر.
+    </footer>
+  </div>
+
+  <script>
+    setTimeout(() => {
+      document.getElementById("loading").classList.add("hidden-screen");
+      document.getElementById("mainContent").classList.remove("hidden-screen");
+    }, 3000);
+
+    document.getElementById("startButton").addEventListener("click", () => {
+      document.getElementById("errorBox").classList.remove("hidden");
+    });
+  </script>
+</body>
+</html>
